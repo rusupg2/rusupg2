@@ -36,7 +36,7 @@ Automation and CRM for niche service industries, and built to order.
 
 #### Where
 
-Poland first, then Ukraine, Czechia, Slovakia and Germany.
+Poland first, then Czechia, Slovakia, Germany and the CIS countries.
 
 ---
 
