@@ -4,7 +4,7 @@
 
 ### Руслан · Lemko Automation
 
-Веду направление Lemko в странах СНГ (кроме Украины): CRM, автоматизация и сайты для бизнеса.
+Разработчик. Занимаюсь маркетингом и привлечением клиентов.
 
 <a href="https://t.me/rusupg2"><img src="https://img.shields.io/badge/Telegram-@rusupg2-0d1117?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117&color=161b22" alt="Telegram" /></a>
 <a href="https://lemko.tech"><img src="https://img.shields.io/badge/lemko.tech-сайт-0d1117?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117&color=161b22" alt="lemko.tech" /></a>
@@ -15,10 +15,9 @@
 
 #### Чем занимаюсь
 
-- **Направление СНГ.** Работаю с клиентами от первого разговора до принятой работы и веду ежедневные операции направления.
-- **CRM для бизнеса.** Отраслевые CRM на общем ядре Lemko: данные, роли, оплаты, сообщения клиентам и мобильное приложение с офлайн-режимом. Под задачи клиента добавляем свои модули.
-- **Автоматизация процессов.** Связываем сервисы, чтобы заявки, уведомления и отчёты проходили без ручного переноса данных.
-- **Сайты на заказ.** Веду заказ от первого контакта до сдачи, в том числе для клиентов из ЕС.
+- **Разработка.** Сайты, CRM и автоматизация процессов для бизнеса.
+- **Маркетинг.** Позиционирование, тексты и продвижение продуктов.
+- **Привлечение клиентов.** Нахожу клиентов и веду их от первого разговора до принятой работы.
 
 #### Стек
 
@@ -31,10 +30,6 @@
 <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
-
-#### География
-
-Страны СНГ, кроме Украины. Сайты на заказ делаю и для клиентов из ЕС.
 
 ---
 
