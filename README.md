@@ -7,7 +7,7 @@
 Lemko Automation: автоматизирую бизнес и привожу клиентов.
 
 <a href="https://t.me/rusupg2"><img src="https://img.shields.io/badge/Telegram-@rusupg2-0d1117?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117&color=161b22" alt="Telegram" /></a>
-<a href="https://lemko.tech"><img src="https://img.shields.io/badge/lemko.tech-сайт-0d1117?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117&color=161b22" alt="lemko.tech" /></a>
+<a href="https://lemko.tech"><img src="https://img.shields.io/badge/lemko.tech-0d1117?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117&color=161b22" alt="lemko.tech" /></a>
 
 </div>
 
